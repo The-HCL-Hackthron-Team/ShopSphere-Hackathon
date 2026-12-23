@@ -1,0 +1,2 @@
+source_system,source_order_id,customer_id,product_id,order_date,quantity,unit_price,order_status,order_id
+Website,W9999,C024,PROD999,2026-07-19,1,1500,DELIVERED,WEB-W9999

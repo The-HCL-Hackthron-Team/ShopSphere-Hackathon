@@ -1,0 +1,16 @@
+product_id,product_name,category,brand,unit_price,stock_quantity
+PROD101,Product 1,Books,Acme,250,71
+PROD102,Product 2,Books,Nova,250,17
+PROD103,Product 3,Home,Nova,5000,176
+PROD104,Product 4,Books,Zen,1500,173
+PROD105,Product 5,Home,Acme,1500,92
+PROD106,Product 6,Fashion,Nova,250,128
+PROD107,Product 7,Electronics,Acme,999,35
+PROD108,Product 8,Fashion,Zen,1500,129
+PROD109,Product 9,Electronics,Acme,1500,104
+PROD110,Product 10,Home,Acme,1500,142
+PROD111,Product 11,Home,Nova,1500,93
+PROD112,Product 12,Books,Acme,500,23
+PROD113,Product 13,Fashion,Acme,500,170
+PROD114,Product 14,Fashion,Acme,1500,152
+PROD115,Product 15,Fashion,Zen,999,3

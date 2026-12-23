@@ -1,0 +1,11 @@
+check,count
+raw_order_rows,205
+duplicate_rows_removed,4
+rejected_rows,1
+clean_order_rows,200
+customers_merged,1
+orders_without_customer,0
+orders_without_payment,11
+orders_without_delivery,37
+payment_amount_mismatches,8
+orphan_payments,1

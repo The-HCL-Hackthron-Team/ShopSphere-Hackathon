@@ -1,0 +1,7 @@
+dataset,rows,columns,duplicate_rows,missing_cells
+website_orders,125,7,4,0
+mobile_orders,80,7,0,0
+customers,41,6,0,0
+products,15,6,0,0
+payments,190,6,0,0
+deliveries,163,6,0,56
